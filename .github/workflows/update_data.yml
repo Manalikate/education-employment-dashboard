@@ -1,1 +1,41 @@
-# GitHub Actions workflow for monthly BLS data updates
+
+name: Update BLS Employment Data
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "23 18 1-20 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python libraries
+        run: pip install -r requirements.txt
+
+      - name: Download BLS data
+        run: python collect_data.py
+
+      - name: Save dataset to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/employment_data.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BLS data"
+            git push
+          fi
+
