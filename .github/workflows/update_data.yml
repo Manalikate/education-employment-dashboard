@@ -1,9 +1,7 @@
-
 name: Update BLS Employment Data
 
 on:
   workflow_dispatch:
-
   schedule:
     - cron: "23 18 1-20 * *"
 
@@ -15,27 +13,26 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install Python libraries
+      - name: Install libraries
         run: pip install -r requirements.txt
 
-      - name: Download BLS data
+      - name: Collect BLS data
         run: python collect_data.py
 
-      - name: Save dataset to GitHub
+      - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/employment_data.csv
           if ! git diff --cached --quiet; then
-            git commit -m "Update BLS data"
+            git commit -m "Update BLS employment data"
             git push
           fi
-
