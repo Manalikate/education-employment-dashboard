@@ -1,0 +1,350 @@
+date,indicator,value
+2022-01-01,Bachelor's or Higher,2.3
+2022-01-01,High School,4.5
+2022-01-01,Less than High School,6.4
+2022-01-01,National Unemployment,4.0
+2022-01-01,Nonfarm Employment,150006.0
+2022-01-01,Some College,3.5
+2022-02-01,Bachelor's or Higher,2.1
+2022-02-01,High School,4.5
+2022-02-01,Less than High School,4.4
+2022-02-01,National Unemployment,3.9
+2022-02-01,Nonfarm Employment,150825.0
+2022-02-01,Some College,3.7
+2022-03-01,Bachelor's or Higher,1.9
+2022-03-01,High School,4.0
+2022-03-01,Less than High School,5.5
+2022-03-01,National Unemployment,3.7
+2022-03-01,Nonfarm Employment,151315.0
+2022-03-01,Some College,3.1
+2022-04-01,Bachelor's or Higher,2.0
+2022-04-01,High School,3.9
+2022-04-01,Less than High School,5.4
+2022-04-01,National Unemployment,3.7
+2022-04-01,Nonfarm Employment,151623.0
+2022-04-01,Some College,3.1
+2022-05-01,Bachelor's or Higher,1.9
+2022-05-01,High School,3.7
+2022-05-01,Less than High School,5.2
+2022-05-01,National Unemployment,3.6
+2022-05-01,Nonfarm Employment,151924.0
+2022-05-01,Some College,3.4
+2022-06-01,Bachelor's or Higher,2.1
+2022-06-01,High School,3.7
+2022-06-01,Less than High School,5.7
+2022-06-01,National Unemployment,3.6
+2022-06-01,Nonfarm Employment,152358.0
+2022-06-01,Some College,3.1
+2022-07-01,Bachelor's or Higher,2.0
+2022-07-01,High School,3.5
+2022-07-01,Less than High School,5.8
+2022-07-01,National Unemployment,3.5
+2022-07-01,Nonfarm Employment,153072.0
+2022-07-01,Some College,2.9
+2022-08-01,Bachelor's or Higher,1.9
+2022-08-01,High School,4.4
+2022-08-01,Less than High School,6.0
+2022-08-01,National Unemployment,3.6
+2022-08-01,Nonfarm Employment,153362.0
+2022-08-01,Some College,3.0
+2022-09-01,Bachelor's or Higher,1.8
+2022-09-01,High School,3.7
+2022-09-01,Less than High School,5.5
+2022-09-01,National Unemployment,3.5
+2022-09-01,Nonfarm Employment,153582.0
+2022-09-01,Some College,2.9
+2022-10-01,Bachelor's or Higher,1.9
+2022-10-01,High School,4.0
+2022-10-01,Less than High School,6.2
+2022-10-01,National Unemployment,3.6
+2022-10-01,Nonfarm Employment,153939.0
+2022-10-01,Some College,3.0
+2022-11-01,Bachelor's or Higher,2.0
+2022-11-01,High School,3.9
+2022-11-01,Less than High School,4.3
+2022-11-01,National Unemployment,3.6
+2022-11-01,Nonfarm Employment,154242.0
+2022-11-01,Some College,3.2
+2022-12-01,Bachelor's or Higher,1.9
+2022-12-01,High School,3.6
+2022-12-01,Less than High School,5.1
+2022-12-01,National Unemployment,3.5
+2022-12-01,Nonfarm Employment,154342.0
+2022-12-01,Some College,2.9
+2023-01-01,Bachelor's or Higher,2.1
+2023-01-01,High School,3.7
+2023-01-01,Less than High School,4.6
+2023-01-01,National Unemployment,3.5
+2023-01-01,Nonfarm Employment,154776.0
+2023-01-01,Some College,2.9
+2023-02-01,Bachelor's or Higher,2.0
+2023-02-01,High School,3.6
+2023-02-01,Less than High School,5.8
+2023-02-01,National Unemployment,3.6
+2023-02-01,Nonfarm Employment,155066.0
+2023-02-01,Some College,3.3
+2023-03-01,Bachelor's or Higher,2.0
+2023-03-01,High School,4.1
+2023-03-01,Less than High School,5.0
+2023-03-01,National Unemployment,3.5
+2023-03-01,Nonfarm Employment,155134.0
+2023-03-01,Some College,2.9
+2023-04-01,Bachelor's or Higher,2.0
+2023-04-01,High School,4.0
+2023-04-01,Less than High School,5.4
+2023-04-01,National Unemployment,3.4
+2023-04-01,Nonfarm Employment,155375.0
+2023-04-01,Some College,2.8
+2023-05-01,Bachelor's or Higher,2.1
+2023-05-01,High School,3.9
+2023-05-01,Less than High School,5.8
+2023-05-01,National Unemployment,3.6
+2023-05-01,Nonfarm Employment,155655.0
+2023-05-01,Some College,3.2
+2023-06-01,Bachelor's or Higher,1.9
+2023-06-01,High School,3.9
+2023-06-01,Less than High School,6.1
+2023-06-01,National Unemployment,3.6
+2023-06-01,Nonfarm Employment,155880.0
+2023-06-01,Some College,3.1
+2023-07-01,Bachelor's or Higher,2.0
+2023-07-01,High School,3.3
+2023-07-01,Less than High School,5.3
+2023-07-01,National Unemployment,3.5
+2023-07-01,Nonfarm Employment,156043.0
+2023-07-01,Some College,3.2
+2023-08-01,Bachelor's or Higher,2.2
+2023-08-01,High School,3.9
+2023-08-01,Less than High School,5.2
+2023-08-01,National Unemployment,3.7
+2023-08-01,Nonfarm Employment,156261.0
+2023-08-01,Some College,3.1
+2023-09-01,Bachelor's or Higher,2.2
+2023-09-01,High School,4.1
+2023-09-01,Less than High School,5.3
+2023-09-01,National Unemployment,3.7
+2023-09-01,Nonfarm Employment,156417.0
+2023-09-01,Some College,3.0
+2023-10-01,Bachelor's or Higher,2.1
+2023-10-01,High School,4.1
+2023-10-01,Less than High School,5.7
+2023-10-01,National Unemployment,3.9
+2023-10-01,Nonfarm Employment,156576.0
+2023-10-01,Some College,3.1
+2023-11-01,Bachelor's or Higher,2.1
+2023-11-01,High School,4.0
+2023-11-01,Less than High School,6.3
+2023-11-01,National Unemployment,3.7
+2023-11-01,Nonfarm Employment,156703.0
+2023-11-01,Some College,2.8
+2023-12-01,Bachelor's or Higher,2.1
+2023-12-01,High School,4.2
+2023-12-01,Less than High School,6.1
+2023-12-01,National Unemployment,3.8
+2023-12-01,Nonfarm Employment,156857.0
+2023-12-01,Some College,3.1
+2024-01-01,Bachelor's or Higher,2.2
+2024-01-01,High School,4.3
+2024-01-01,Less than High School,6.1
+2024-01-01,National Unemployment,3.7
+2024-01-01,Nonfarm Employment,157032.0
+2024-01-01,Some College,3.2
+2024-02-01,Bachelor's or Higher,2.3
+2024-02-01,High School,4.2
+2024-02-01,Less than High School,6.2
+2024-02-01,National Unemployment,3.9
+2024-02-01,Nonfarm Employment,157238.0
+2024-02-01,Some College,3.2
+2024-03-01,Bachelor's or Higher,2.1
+2024-03-01,High School,4.2
+2024-03-01,Less than High School,5.0
+2024-03-01,National Unemployment,3.9
+2024-03-01,Nonfarm Employment,157466.0
+2024-03-01,Some College,3.4
+2024-04-01,Bachelor's or Higher,2.2
+2024-04-01,High School,4.1
+2024-04-01,Less than High School,6.0
+2024-04-01,National Unemployment,3.9
+2024-04-01,Nonfarm Employment,157530.0
+2024-04-01,Some College,3.3
+2024-05-01,Bachelor's or Higher,2.1
+2024-05-01,High School,4.3
+2024-05-01,Less than High School,6.0
+2024-05-01,National Unemployment,3.9
+2024-05-01,Nonfarm Employment,157608.0
+2024-05-01,Some College,3.1
+2024-06-01,Bachelor's or Higher,2.4
+2024-06-01,High School,4.2
+2024-06-01,Less than High School,6.0
+2024-06-01,National Unemployment,4.1
+2024-06-01,Nonfarm Employment,157695.0
+2024-06-01,Some College,3.5
+2024-07-01,Bachelor's or Higher,2.3
+2024-07-01,High School,4.6
+2024-07-01,Less than High School,6.8
+2024-07-01,National Unemployment,4.2
+2024-07-01,Nonfarm Employment,157748.0
+2024-07-01,Some College,3.6
+2024-08-01,Bachelor's or Higher,2.5
+2024-08-01,High School,4.0
+2024-08-01,Less than High School,7.0
+2024-08-01,National Unemployment,4.2
+2024-08-01,Nonfarm Employment,157757.0
+2024-08-01,Some College,3.5
+2024-09-01,Bachelor's or Higher,2.3
+2024-09-01,High School,4.0
+2024-09-01,Less than High School,6.7
+2024-09-01,National Unemployment,4.1
+2024-09-01,Nonfarm Employment,157912.0
+2024-09-01,Some College,3.4
+2024-10-01,Bachelor's or Higher,2.5
+2024-10-01,High School,4.0
+2024-10-01,Less than High School,6.5
+2024-10-01,National Unemployment,4.1
+2024-10-01,Nonfarm Employment,157945.0
+2024-10-01,Some College,3.4
+2024-11-01,Bachelor's or Higher,2.4
+2024-11-01,High School,4.5
+2024-11-01,Less than High School,5.9
+2024-11-01,National Unemployment,4.2
+2024-11-01,Nonfarm Employment,158079.0
+2024-11-01,Some College,3.6
+2024-12-01,Bachelor's or Higher,2.5
+2024-12-01,High School,4.4
+2024-12-01,Less than High School,5.7
+2024-12-01,National Unemployment,4.1
+2024-12-01,Nonfarm Employment,158316.0
+2024-12-01,Some College,3.4
+2025-01-01,Bachelor's or Higher,2.3
+2025-01-01,High School,4.4
+2025-01-01,Less than High School,5.2
+2025-01-01,National Unemployment,4.0
+2025-01-01,Nonfarm Employment,158268.0
+2025-01-01,Some College,3.5
+2025-02-01,Bachelor's or Higher,2.5
+2025-02-01,High School,4.3
+2025-02-01,Less than High School,6.0
+2025-02-01,National Unemployment,4.2
+2025-02-01,Nonfarm Employment,158310.0
+2025-02-01,Some College,3.5
+2025-03-01,Bachelor's or Higher,2.6
+2025-03-01,High School,4.2
+2025-03-01,Less than High School,5.8
+2025-03-01,National Unemployment,4.2
+2025-03-01,Nonfarm Employment,158377.0
+2025-03-01,Some College,3.5
+2025-04-01,Bachelor's or Higher,2.5
+2025-04-01,High School,4.0
+2025-04-01,Less than High School,6.2
+2025-04-01,National Unemployment,4.2
+2025-04-01,Nonfarm Employment,158485.0
+2025-04-01,Some College,3.6
+2025-05-01,Bachelor's or Higher,2.6
+2025-05-01,High School,4.4
+2025-05-01,Less than High School,5.6
+2025-05-01,National Unemployment,4.3
+2025-05-01,Nonfarm Employment,158498.0
+2025-05-01,Some College,3.3
+2025-06-01,Bachelor's or Higher,2.5
+2025-06-01,High School,4.0
+2025-06-01,Less than High School,5.8
+2025-06-01,National Unemployment,4.1
+2025-06-01,Nonfarm Employment,158478.0
+2025-06-01,Some College,3.2
+2025-07-01,Bachelor's or Higher,2.7
+2025-07-01,High School,4.4
+2025-07-01,Less than High School,5.6
+2025-07-01,National Unemployment,4.3
+2025-07-01,Nonfarm Employment,158542.0
+2025-07-01,Some College,3.0
+2025-08-01,Bachelor's or Higher,2.7
+2025-08-01,High School,4.3
+2025-08-01,Less than High School,6.7
+2025-08-01,National Unemployment,4.3
+2025-08-01,Nonfarm Employment,158472.0
+2025-08-01,Some College,3.2
+2025-09-01,Bachelor's or Higher,2.8
+2025-09-01,High School,4.2
+2025-09-01,Less than High School,6.8
+2025-09-01,National Unemployment,4.4
+2025-09-01,Nonfarm Employment,158548.0
+2025-09-01,Some College,3.4
+2025-10-01,Nonfarm Employment,158408.0
+2025-11-01,Bachelor's or Higher,2.9
+2025-11-01,High School,4.4
+2025-11-01,Less than High School,6.8
+2025-11-01,National Unemployment,4.5
+2025-11-01,Nonfarm Employment,158449.0
+2025-11-01,Some College,3.5
+2025-12-01,Bachelor's or Higher,2.8
+2025-12-01,High School,4.0
+2025-12-01,Less than High School,5.6
+2025-12-01,National Unemployment,4.4
+2025-12-01,Nonfarm Employment,158432.0
+2025-12-01,Some College,3.8
+2026-01-01,Bachelor's or Higher,3.0
+2026-01-01,High School,4.6
+2026-01-01,Less than High School,5.3
+2026-01-01,National Unemployment,4.3
+2026-01-01,Nonfarm Employment,158592.0
+2026-01-01,Some College,3.6
+2026-02-01,Bachelor's or Higher,3.0
+2026-02-01,High School,4.8
+2026-02-01,Less than High School,5.6
+2026-02-01,National Unemployment,4.4
+2026-02-01,Nonfarm Employment,158436.0
+2026-02-01,Some College,3.5
+2026-03-01,Bachelor's or Higher,2.8
+2026-03-01,High School,4.7
+2026-03-01,Less than High School,5.9
+2026-03-01,National Unemployment,4.3
+2026-03-01,Nonfarm Employment,158650.0
+2026-03-01,Some College,3.6
+2026-04-01,Bachelor's or Higher,2.8
+2026-04-01,High School,4.7
+2026-04-01,Less than High School,6.4
+2026-04-01,National Unemployment,4.3
+2026-04-01,Nonfarm Employment,158798.0
+2026-04-01,Some College,3.2
+2026-05-01,Bachelor's or Higher,2.7
+2026-05-01,High School,4.4
+2026-05-01,Less than High School,6.0
+2026-05-01,National Unemployment,4.3
+2026-05-01,Nonfarm Employment,158861.0
+2026-05-01,Some College,3.6
+2026-06-01,Bachelor's or Higher,2.7
+2026-06-01,High School,4.2
+2026-06-01,Less than High School,5.5
+2026-06-01,National Unemployment,4.2
+2026-06-01,Nonfarm Employment,158892.0
+2026-06-01,Some College,3.6
+2026-07-01,Bachelor's or Higher,2.7
+2026-07-01,High School,4.0
+2026-07-01,Less than High School,5.4
+2026-07-01,National Unemployment,4.1
+2026-07-01,Nonfarm Employment,158882.0
+2026-07-01,Some College,3.6
+2026-08-01,Bachelor's or Higher,2.7
+2026-08-01,High School,4.4
+2026-08-01,Less than High School,4.7
+2026-08-01,National Unemployment,4.1
+2026-08-01,Nonfarm Employment,159068.0
+2026-08-01,Some College,3.7
+2026-09-01,Bachelor's or Higher,2.5
+2026-09-01,High School,4.4
+2026-09-01,Less than High School,4.3
+2026-09-01,National Unemployment,4.2
+2026-09-01,Nonfarm Employment,159071.0
+2026-09-01,Some College,3.6
+2026-10-01,Bachelor's or Higher,2.6
+2026-10-01,High School,3.8
+2026-10-01,Less than High School,5.8
+2026-10-01,National Unemployment,4.1
+2026-10-01,Nonfarm Employment,159215.0
+2026-10-01,Some College,3.9
+2026-11-01,Bachelor's or Higher,2.4
+2026-11-01,High School,3.8
+2026-11-01,Less than High School,5.0
+2026-11-01,National Unemployment,4.0
+2026-11-01,Nonfarm Employment,159209.0
+2026-11-01,Some College,3.7
