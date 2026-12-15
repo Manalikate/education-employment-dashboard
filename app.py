@@ -215,3 +215,8 @@ st.write(
     "differences in employment outcomes."
 )
 
+st.info(
+    "Data Note: Unemployment data for October 2025 is missing "
+    "because the BLS did not collect household survey data "
+    "during the federal government shutdown."
+)
